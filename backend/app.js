@@ -13,6 +13,8 @@ app.use("/api/applications", applicationRoutes);
 
 app.get("/api/health", (req, res) => res.status(200).json({ status: "ok" }));
 
+app.get("/", (req, res) => res.json({ status: "ok", message: "Job Tracker API is live" }));
+
 // 404 fallback
 app.use((req, res) => res.status(404).json({ message: "Route not found" }));
 
